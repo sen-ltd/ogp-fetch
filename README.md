@@ -113,3 +113,9 @@ All network paths are exercised via `httpx.MockTransport` — the test suite nev
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/every-link-preview-in-your-app-is-the-same-30-lines-you-havent-written-yet-1an8
+<!-- /sen-publish:links -->
